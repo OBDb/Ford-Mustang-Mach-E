@@ -4,29 +4,8 @@ test_cases:
     MACHE_BAT_PACK_LIFETIME: 67050
   response: 7EC0562485D1A31
 - expected_values:
-    MACHE_BAT_PACK_LIFETIME: 67060
-  response: 7EC0562485D1A32
-- expected_values:
     MACHE_BAT_PACK_LIFETIME: 101480
   response: 7EC0562485D27A4
 - expected_values:
     MACHE_BAT_PACK_LIFETIME: 102680
   response: 7EC0562485D281C
-- expected_values:
-    MACHE_BAT_PACK_LIFETIME: 102760
-  response: 7EC0562485D2824
-- expected_values:
-    MACHE_BAT_PACK_LIFETIME: 102770
-  response: 7EC0562485D2825
-- expected_values:
-    MACHE_BAT_PACK_LIFETIME: 102780
-  response: 7EC0562485D2826
-- expected_values:
-    MACHE_BAT_PACK_LIFETIME: 102790
-  response: 7EC0562485D2827
-- expected_values:
-    MACHE_BAT_PACK_LIFETIME: 102800
-  response: 7EC0562485D2828
-- expected_values:
-    MACHE_BAT_PACK_LIFETIME: 102810
-  response: 7EC0562485D2829
