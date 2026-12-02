@@ -4,8 +4,8 @@ test_cases:
     MACHE_COOLANT_HTR_PWR: 0
   response: 7EE056248DE0000
 - expected_values:
-    MACHE_COOLANT_HTR_PWR: 1.004
-  response: 7EE056248DE03EC
+    MACHE_COOLANT_HTR_PWR: 1.267
+  response: 7EE056248DE04F3
 - expected_values:
     MACHE_COOLANT_HTR_PWR: 5.293
   response: 7EE056248DE14AD
