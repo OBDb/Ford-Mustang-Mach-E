@@ -4,6 +4,9 @@ test_cases:
     MACHE_ODO_PSCM: 31863
   response: 7380662DD01007C77
 - expected_values:
+    MACHE_ODO_PSCM: 31871
+  response: 7380662DD01007C7F
+- expected_values:
     MACHE_ODO_PSCM: 91790
   response: 7380662DD0101668E
 - expected_values:
