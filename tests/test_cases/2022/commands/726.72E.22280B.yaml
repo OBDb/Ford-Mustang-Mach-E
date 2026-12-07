@@ -50,3 +50,8 @@ test_cases:
   response: |-
     72E100C62280B6503DD
     72E216202E43446C500
+- expected_values:
+    MACHE_TYRE_T: 13
+  response: |-
+    72E100C62280B6B2091
+    72E212D031635467200
