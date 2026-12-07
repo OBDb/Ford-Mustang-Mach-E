@@ -1,8 +1,8 @@
 command_id: 7E4.7EC.224801
 test_cases:
 - expected_values:
-    MACHE_HVBAT_SOC: 31.19
-  response: 7EC056248013CEB
+    MACHE_HVBAT_SOC: 12.74
+  response: 7EC0562480118E2
 - expected_values:
     MACHE_HVBAT_SOC: 47.614
   response: 7EC056248015CFF
