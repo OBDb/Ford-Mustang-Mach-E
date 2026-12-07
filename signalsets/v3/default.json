@@ -653,7 +653,7 @@
   "signals": [
     {"id": "MACHE_EV_SUP_EQUIPMENT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "EV supply equipment type detected"}
   ]},
-{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "4852"}, "freq": 1,
+{ "hdr": "7E4", "rax": "7EC", "cmd": {"22": "4852"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "MACHE_BAT_DCHG_POWER_LIM", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "kilowatts" }, "name": "Battery discharge power limit"}
   ]},
