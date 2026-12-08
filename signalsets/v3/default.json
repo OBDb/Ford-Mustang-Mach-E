@@ -728,7 +728,7 @@
   ]},
 { "hdr": "7E6", "rax": "7EE", "cmd": {"22": "1E1C"}, "freq": 5, "dbgfilter": { "from": 2027 },
   "signals": [
-    {"id": "MACHE_TT", "path": "Transmission", "fmt": { "len": 16, "max": 300, "min": -300, "div": 16, "sign": true, "unit": "celsius" }, "name": "Transmission temperature"}
+    {"id": "MACHE_TT", "path": "Transmission", "fmt": { "len": 16, "max": 300, "min": -300, "div": 16, "sign": true, "unit": "celsius" }, "name": "Transmission temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "7E6", "rax": "7EE", "cmd": {"22": "1E2C"}, "freq": 1, "dbgfilter": { "from": 2027 },
   "signals": [
