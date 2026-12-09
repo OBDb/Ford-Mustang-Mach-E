@@ -4,8 +4,8 @@ test_cases:
     MACHE_ODO_BCM: 17689
   response: 7680662DD01004519
 - expected_values:
-    MACHE_ODO_BCM: 34745
-  response: 7680662DD010087B9
+    MACHE_ODO_BCM: 34826
+  response: 7680662DD0100880A
 - expected_values:
     MACHE_ODO_BCM: 79354
   response: 7680662DD010135FA
