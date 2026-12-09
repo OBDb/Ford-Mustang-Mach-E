@@ -15,5 +15,5 @@ test_cases:
     MACHE_TT: 16.625
   response: 7EE05621E1C010A
 - expected_values:
-    MACHE_TT: 35.375
-  response: 7EE05621E1C0236
+    MACHE_TT: 34.1875
+  response: 7EE05621E1C0223
