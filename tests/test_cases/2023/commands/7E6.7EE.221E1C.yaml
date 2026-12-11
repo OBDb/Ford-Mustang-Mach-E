@@ -9,11 +9,11 @@ test_cases:
     MACHE_TT: 1.625
   response: 7EE05621E1C001A
 - expected_values:
+    MACHE_TT: 15.9375
+  response: 7EE05621E1C00FF
+- expected_values:
     MACHE_TT: 16
   response: 7EE05621E1C0100
-- expected_values:
-    MACHE_TT: 31.9375
-  response: 7EE05621E1C01FF
 - expected_values:
     MACHE_TT: 32.125
   response: 7EE05621E1C0202
