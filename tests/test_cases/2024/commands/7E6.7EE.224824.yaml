@@ -1,8 +1,8 @@
 command_id: 7E6.7EE.224824
 test_cases:
 - expected_values:
-    MACHE_PRI_MOTOR_INV_T: 19
-  response: 7EE056248240013
+    MACHE_PRI_MOTOR_INV_T: 17
+  response: 7EE056248240011
 - expected_values:
     MACHE_PRI_MOTOR_INV_T: 66
   response: 7EE056248240042
