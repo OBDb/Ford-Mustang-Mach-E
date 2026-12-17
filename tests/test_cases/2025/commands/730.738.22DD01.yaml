@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     MACHE_ODO_PSCM: 12036
   response: 7380662DD01002F04
+- expected_values:
+    MACHE_ODO_PSCM: 17489
+  response: 7380662DD01004451

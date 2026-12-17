@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     MACHE_FSM_AUTOMATIC: 0.2
   response: 76C0562A2200002
+- expected_values:
+    MACHE_FSM_AUTOMATIC: 0.6
+  response: 76C0562A2200006
