@@ -9,5 +9,5 @@ test_cases:
     72E0462402A8A
     72E0562281502F1
 - expected_values:
-    MACHE_12V_V: 15.1
-  response: 72E0462402AB6
+    MACHE_12V_V: 15.2
+  response: 72E0462402AB8
