@@ -4,6 +4,9 @@ test_cases:
     MACHE_OUTDOOR_T_BCM: 4
   response: 7680462DD052C
 - expected_values:
+    MACHE_OUTDOOR_T_BCM: 14
+  response: 7680462DD0536
+- expected_values:
     MACHE_OUTDOOR_T_BCM: 23
   response: 7680462DD053F
 - expected_values:

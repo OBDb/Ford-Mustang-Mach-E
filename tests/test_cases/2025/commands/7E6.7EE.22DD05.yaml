@@ -4,6 +4,9 @@ test_cases:
     MACHE_OUTSIDE_T: 39.2
   response: 7EE0462DD052C
 - expected_values:
+    MACHE_OUTSIDE_T: 57.2
+  response: 7EE0462DD0536
+- expected_values:
     MACHE_OUTSIDE_T: 73.4
   response: 7EE0462DD053F
 - expected_values:
