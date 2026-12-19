@@ -1,8 +1,8 @@
 command_id: 7E6.7EE.221E1C
 test_cases:
 - expected_values:
-    MACHE_TT: 13.0625
-  response: 7EE05621E1C00D1
+    MACHE_TT: 8.875
+  response: 7EE05621E1C008E
 - expected_values:
     MACHE_TT: 15.9375
   response: 7EE05621E1C00FF
