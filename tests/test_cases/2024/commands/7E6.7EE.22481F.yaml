@@ -1,8 +1,8 @@
 command_id: 7E6.7EE.22481F
 test_cases:
 - expected_values:
-    MACHE_PRI_MOTOR_COIL_T: 9
-  response: 7EE0562481F0009
+    MACHE_PRI_MOTOR_COIL_T: 6
+  response: 7EE0562481F0006
 - expected_values:
     MACHE_PRI_MOTOR_COIL_T: 76
   response: 7EE0562481F004C
