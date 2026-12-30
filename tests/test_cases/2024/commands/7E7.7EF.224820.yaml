@@ -1,8 +1,8 @@
 command_id: 7E7.7EF.224820
 test_cases:
 - expected_values:
-    MACHE_SEC_MOTOR_COIL_T: 9
-  response: 7EF056248200009
+    MACHE_SEC_MOTOR_COIL_T: 6
+  response: 7EF056248200006
 - expected_values:
     MACHE_SEC_MOTOR_COIL_T: 104
   response: 7EF056248200068
